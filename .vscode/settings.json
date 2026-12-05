@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "C:/javafx-sdk-27.0.1.1/lib/*.jar",
+        "C:/sqlite-jdbc-3.54.1.0.jar"
+    ]
+}
